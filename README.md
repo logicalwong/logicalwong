@@ -82,28 +82,35 @@ I'm a seasoned FinTech and innovation leader with over a decade of experience nu
 ---
 
 ## 🌟 Featured Projects
-### 0. 🐍 Retro Greedy Snake Arcade
+### 1. 🚇 **NextStop (下一站) – HK MTR Social & AI Companion App**
+> **Status:** 🚀 Completed
+> **Tech Stack:** React, Vite, Tailwind CSS, Framer Motion, Supabase (Auth, Realtime, Storage), OpenRouter API, Vercel Serverless Functions
+> **Description:** A bilingual (EN / 繁中) Hong Kong commuter dating and social web app built around MTR stations. Features multi-criteria discovery filters (gender, age, MTR station, Real vs. AI mode), a swipe deck, real-time WebSocket human-to-human messaging, halfway MTR meetup prompts, and "Virtual Delight" AI companions powered by OpenRouter via a secure Vercel serverless endpoint.
+> **Live App:** https://next-stop-pearl.vercel.app/
+> **Repository:** https://github.com/logicalwong/NextStop
+
+### 2. 🐍 **Retro Greedy Snake Arcade**
 > **Status:** 🚀 Completed
 > **Tech Stack:** HTML5 Canvas, JavaScript (ES6+), CSS3
 > **Description:** A classic browser-based Snake game featuring smooth responsive grid movement, dynamic speed progression, score tracking, and custom collision detection
-> **Game page** : https://snake-quest-nu.vercel.app/
+> **Game page:** https://snake-quest-nu.vercel.app/
 
-### 1. 🔍 **Startup Health & Funding Readiness Agent**
+### 3. 🔍 **Startup Health & Funding Readiness Agent**
 > **Status:** 🚧 In Development
 > **Tech Stack:** LangGraph, RAG, LLMs, Vector DB, Document Parsing
 > **Description:** Multi-agent system that interviews founders, analyzes business plans, and provides objective, score-based assessments against specific incubation program criteria. Transforms manual, time-intensive processes into automated, scalable workflows.
 
-### 2. 📊 **ESG Investment Intelligence & Reporting Agent**
+### 4. 📊 **ESG Investment Intelligence & Reporting Agent**
 > **Status:** 🚧 In Development
 > **Tech Stack:** RAG, Multi-Agent Orchestration, Financial APIs, Unstructured.io
 > **Description:** Automates extraction of ESG metrics from unstructured company data and generates reports aligned with SASB, GRI, and TCFD frameworks. Empowers investors with real-time sustainability intelligence.
 
-### 3. 📝 **Smart Stakeholder Communication Hub**
+### 5. 📝 **Smart Stakeholder Communication Hub**
 > **Status:** 📋 Planning
 > **Tech Stack:** API Integrations, LLMs, Workflow Automation
 > **Description:** Centralized system that ingests project communications (emails, Slack, meeting notes) and automatically produces tailored status reports for executives, team members, clients, and investors—reducing reporting time by 70%.
 
-### 4. 🌐 **Web3 Regulatory Risk Radar**
+### 6. 🌐 **Web3 Regulatory Risk Radar**
 > **Status:** 💡 Conceptual
 > **Tech Stack:** Web Scraping, LLM Analysis, Alert Systems
 > **Description:** Real-time monitoring system for FinTech and Web3 regulatory changes with automated impact assessment capabilities. Keeps stakeholders ahead of compliance requirements.
@@ -138,75 +145,3 @@ Supervising and reviewing final year projects, mentoring the next generation of 
 - ✅ **PRINCE2 Agile® Foundation**
 - ✅ **PSM** (Professional Scrum Master)
 - ✅ **PSPO** (Professional Scrum Product Owner)
-- ✅ **ITIL®** (Information Technology Infrastructure Library)
-- ✅ **CEP®** (Certified ESG Planner)
-- ✅ **Certificate in ESG Investing**
-
----
-
-## 🏆 Awards & Recognition
-
-| **Year** | **Award** | **Project** |
-|----------|-----------|-------------|
-| 2021 | 🥈 1st Runner Up (Smart City Theme) | Save Car King Project – Techathon |
-| 2019 | 🥉 2nd Runner Up | Lovcraft App – Startup Weekend Cantonese Edition |
-
----
-
-## 🌟 Key Skills
-
-### **Strategic & Business**
-- Stakeholder Engagement & Relationship Management
-- Business Development & Financial Management
-- Entrepreneurship & Ecosystem Building
-- Investment & Funding Strategy
-- Technology Solution Development
-
-### **Technical & Project**
-- Agile & Traditional Project Management (Hybrid)
-- Digital Transformation & UX/UI Strategy
-- AI Agent Development & Automation
-- GenAI Tools & Application
-- System Architecture & Integration
-- Policy & Regulatory Analysis
-
----
-
-## 📫 Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/jay-wong-51a58b30" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" style="height: 3rem; width: 3rem;">
-  </a> &nbsp;
-  <a href="mailto:jaywong151@gmail.com">
-    <img src="https://img.icons8.com/?size=100&id=37246&format=png&color=000000" alt="Gmail" style="height: 3rem; width: 3rem;">
-  </a>
-</p>
-
-
----
-
-## 💡 Thought Leadership & Interests
-
-- 🏦 **FinTech Innovation** – Digital banking, payment systems, pension modernization
-- 🧠 **AI Agents & Automation** – Agentic workflows, RAG, multi-agent systems
-- ⛓️ **Web3 & Blockchain** – DeFi, smart contract analysis, crypto regulation
-- 🌱 **ESG & Sustainable Finance** – Impact investing, regulatory compliance, reporting
-- 📚 **Mentorship & Community Building** – Nurturing startups and emerging talent
-- 🏛️ **Public Policy & Corporate Governance** – International regulatory frameworks
-
----
-
-## 🤝 Let's Collaborate!
-
-I'm always open to interesting collaborations, mentorship opportunities, and conversations at the intersection of technology, finance, and sustainability. Feel free to reach out!
-
----
-
-<div align="center">
-  <i>"Don't be surprised if you find me in any start-up events!"</i> 🚀
-  <br><br>
-  <b>⭐ If you find my projects interesting, consider giving them a star!</b>
-  <br><br>
-  <i>© 2026 Jay Wong | Built with ❤️ and ☕</i>
-</div>
